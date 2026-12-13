@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "last_update": "2025-01-15",
+  "keys": [
+    {
+      "key": "BRI",
+      "user": "BRI",
+      "expired": "2030-12-31",
+      "status": "active",
+      "hwid": "EOS-7215ab6c-7F78459C"
+    },
+    {
+      "key": "VIP01",
+      "user": "VIP01",
+      "expired": "8026-12-26",
+      "status": "active",
+      "hwid": "EOS-c5624125-991BC83B"
+    }
+  ]
+}
