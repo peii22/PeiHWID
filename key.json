@@ -17,6 +17,13 @@
       "hwid": "EOS-a78d9508-4FCB9DD3"
     },
     {
+      "key": "BRII",
+      "user": "BRII",
+      "expired": "2030-12-31",
+      "status": "active",
+      "hwid": "EOS-5e807cc8-6A97E26B"
+    },
+    {
       "key": "VIP02",
       "user": "VIP02",
       "expired": "2030-12-26",
