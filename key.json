@@ -17,6 +17,13 @@
       "hwid": "EOS-a78d9508-4FCB9DD3"
     },
     {
+      "key": "VIP02",
+      "user": "VIP02",
+      "expired": "2030-12-26",
+      "status": "active",
+      "hwid": "EOS-9991b6fc-C9D9A500"
+    },
+    {
       "key": "VVIP",
       "user": "VVIP",
       "expired": "2030-12-31",
