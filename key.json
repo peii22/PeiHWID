@@ -36,6 +36,13 @@
       "expired": "2030-12-31",
       "status": "active",
       "hwid": "EOS-a04b5a3f-7CB1F57D"
+    },
+    {
+      "key": "VVIP1",
+      "user": "VVIP1",
+      "expired": "2030-12-31",
+      "status": "active",
+      "hwid": "EOS-ed6df8c5-90CC7341"
     }
   ]
 }
